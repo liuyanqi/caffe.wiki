@@ -15,3 +15,19 @@ step 3. kill the display Manager
 step 4. go to runlevel 3
 
     sudo init 3
+
+## Disable nouveau driver
+    sudo nano /etc/modprobe.b/blacklist.conf
+
+add the following lines to the file
+    blacklist nouveau
+    options nouveau modeset=0
+    blacklist vga16fb
+    blacklist rivafb
+    blacklist nvidiafb
+    blacklist rivatv
+
+save the file and exit and run 
+    sudo update-initramfs -u
+
+reboot the system 
