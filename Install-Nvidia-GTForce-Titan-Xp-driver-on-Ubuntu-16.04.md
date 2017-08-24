@@ -21,10 +21,15 @@ step 4. go to runlevel 3
 
 add the following lines to the file
     blacklist nouveau
+
     options nouveau modeset=0
+
     blacklist vga16fb
+
     blacklist rivafb
+
     blacklist nvidiafb
+
     blacklist rivatv
 
 save the file and exit and run 
