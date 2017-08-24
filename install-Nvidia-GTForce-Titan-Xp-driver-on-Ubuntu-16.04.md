@@ -5,8 +5,13 @@ Go to http://www.nvidia.com/Download/index.aspx?lang=en-us to find the correct d
 
 ## Stop X server and go to run level 3
 step 1. ctrl+alt+f1
+
 step 2. login and password
+
 step 3. kill the display Manager
+
     sudo service lightdm stop
+
 step 4. go to runlevel 3
+
     sudo init 3
