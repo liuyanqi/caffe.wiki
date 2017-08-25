@@ -9,7 +9,7 @@ most importantly, you should install linux kernal header files by
 
     sudo apt-get install linux-headers-$(uname -r)
 
-## install cuda 8
+## Install cuda 8
 
     sudo dpkg -i cuda-repo-ubuntu1604_8.0.61-1_amd64.deb
 
@@ -17,7 +17,7 @@ most importantly, you should install linux kernal header files by
 
     sudo apt-get install cuda
 
-## install cudnn library
+## Install cuDNN library
 https://gist.github.com/mjdietzx/0ff77af5ae60622ce6ed8c4d9b419f45
 
 go to the website https://developer.nvidia.com/cudnn to download the library. login is required. Here, I downloaded cuDNN V6.0 developer version. 
